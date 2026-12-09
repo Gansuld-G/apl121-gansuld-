@@ -1,0 +1,9 @@
+8
+101 Bat-Erdene 24 10860
+102 Dorj 45 12420
+103 Sarnai 31 11700
+104 Tuya 62 15300
+105 Munkh-Orgil 19 9900
+106 Oyun 52 13560
+107 Naran 67 16800
+108 Temuulen 38 11100
